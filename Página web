@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Meu Projeto Web</title>
+  <style>
+    body { font-family: sans-serif; text-align: center; background: #121212; color: white; padding: 50px; }
+    h1 { color: #00ff88; }
+  </style>
+</head>
+<body>
+  <h1>Meu Projeto - Alura</h1>
+  <p>Página web desenvolvida para a atividade do curso.</p>
+</body>
+</html>
